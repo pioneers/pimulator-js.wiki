@@ -1,11 +1,7 @@
-![Field dimensions](https://github.com/pioneers/pimulator-js/blob/master/docs/field_dimensions.png)
-![Webapp - field](https://github.com/pioneers/pimulator-js/blob/master/docs/webapp_field.png)
-![Webapp - field code](https://github.com/pioneers/pimulator-js/blob/master/docs/webapp_field_code.png)
-
 <p float="left">
-  <img src="https://github.com/pioneers/pimulator-js/blob/master/docs/field_dimensions.png" height="200" />
-  <img src="https://github.com/pioneers/pimulator-js/blob/master/docs/webapp_field.png" height="200" /> 
-  <img src="https://github.com/pioneers/pimulator-js/blob/master/docs/webapp_field_code.png" height="200" />
+  <img src="https://github.com/pioneers/pimulator-js/blob/master/docs/field_dimensions.png" height="300" />
+  <img src="https://github.com/pioneers/pimulator-js/blob/master/docs/webapp_field.png" height="300" /> 
+  <img src="https://github.com/pioneers/pimulator-js/blob/master/docs/webapp_field_code.png" height="300" />
 </p>
 
 The field in the Pimulator is a square with dimensions 144 by 144 inches. In the [web app](https://pimulator.pierobotics.org/), you will see that the UI displays the coordinates of the center of the robot, according to the coordinate system in the diagram above.
