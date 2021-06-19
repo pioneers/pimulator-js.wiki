@@ -1,0 +1,1 @@
+![Field dimensions](https://github.com/pioneers/pimulator-js/blob/master/docs/field_dimensions.png)
